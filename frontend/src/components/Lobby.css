@@ -1,0 +1,162 @@
+
+.lobby-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #090d18;
+  color: #fff;
+}
+
+.lobby-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  background: #121a2b;
+  border: 1px solid #26344d;
+  border-radius: 18px;
+}
+
+.lobby-tag {
+  color: #f5a623;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.lobby-card h1 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.lobby-card h1 span {
+  color: #f5a623;
+}
+
+.lobby-description {
+  color: #9ba9bd;
+  margin-bottom: 30px;
+}
+
+.lobby-code {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 25px;
+  background: #0b1220;
+  border: 1px dashed #465675;
+  border-radius: 12px;
+}
+
+.lobby-code span {
+  color: #9ba9bd;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.lobby-code strong {
+  color: #f5a623;
+  font-size: 36px;
+  letter-spacing: 8px;
+}
+
+.lobby-code button,
+.start-race-button {
+  border: none;
+  border-radius: 7px;
+  padding: 12px 22px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lobby-code button {
+  background: #26344d;
+  color: white;
+}
+
+.players-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0 15px;
+}
+
+.players-heading h2 {
+  font-size: 17px;
+}
+
+.players-heading span {
+  color: #f5a623;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.player-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  background: #1a263b;
+  border-radius: 9px;
+}
+
+.player-avatar {
+  font-size: 23px;
+}
+
+.player-row span {
+  flex: 1;
+  font-weight: 600;
+}
+
+.player-row small {
+  color: #f5a623;
+  font-weight: 800;
+  font-size: 10px;
+}
+
+.start-race-button {
+  width: 100%;
+  margin-top: 30px;
+  background: #f5a623;
+  color: #111827;
+  font-size: 15px;
+}
+
+.start-race-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.waiting-message {
+  text-align: center;
+  color: #f5a623;
+  margin-top: 30px;
+}
+
+.lobby-error {
+  color: #ff7777;
+  margin-top: 15px;
+}
+
+@media (max-width: 520px) {
+  .lobby-card {
+    padding: 25px 18px;
+  }
+
+  .lobby-card h1 {
+    font-size: 29px;
+  }
+
+  .lobby-code strong {
+    font-size: 29px;
+  }
+}

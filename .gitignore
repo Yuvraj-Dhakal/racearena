@@ -1,0 +1,26 @@
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Java / Maven
+backend/target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
